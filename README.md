@@ -9,14 +9,15 @@ Hệ thống lớp học trực tuyến xây dựng trên nền tảng MERN Stac
 
 ## Khởi chạy dự án cục bộ
 
-1. Cài đặt và chạy Backend (cổng `5000`)
+
+###1. Cài đặt và chạy Backend (cổng `5000`)
 
 ```bash
 cd backend
 npm install
 npm run dev
 
-2. Cài đặt và chạy Frontend (cổng 5173)
+###2. Cài đặt và chạy Frontend (cổng 5173)
 
 cd frontend
 npm install
@@ -25,4 +26,4 @@ npm run dev
 
 
 
-Sau khi cả hai tiến trình chạy xong, mở trình duyệt tại http://localhost:5173 để sử dụng.
+###Sau khi cả hai tiến trình chạy xong, mở trình duyệt tại http://localhost:5173 để sử dụng.
